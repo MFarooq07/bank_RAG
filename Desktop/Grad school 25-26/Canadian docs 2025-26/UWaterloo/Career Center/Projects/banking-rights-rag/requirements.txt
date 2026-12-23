@@ -1,4 +1,0 @@
-streamlit>=1.69
-fastembed>=0.10
-google-genai>=3.12
-numpy
